@@ -57,7 +57,7 @@ export default function Enroll() {
   }, [user, form.email]);
 
   const price = calculatePrice(form.duration);
-  const upiId = "yourupi@bank";
+  const upiId = "alokgupta3994@oksbi";
   const upiLink = `upi://pay?pa=${upiId}&pn=Earny&am=${price.final}&cu=INR&tn=Earny+Course+Enrollment`;
 
   const setField = <K extends keyof typeof form>(k: K, v: (typeof form)[K]) =>
